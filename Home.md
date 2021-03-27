@@ -1,0 +1,1 @@
+To strona zawierająca przykłady rozwiązań stosowanych w narzędziu Multimedia Fusion 2.5 Clickteam.
